@@ -1,35 +1,53 @@
+
+<div align="center">
+
 # E-Commerce Revenue & Customer Intelligence
 
-### From Raw Transactions to Business Decisions
+### End-to-End Data Analytics & Business Intelligence
 
-**End-to-End Data Analytics Case Study | Python · SQL · PostgreSQL · Power BI · DAX**
+Transforming transactional data into meaningful revenue insights, customer intelligence, and data-driven business strategies.
 
-[Explore Power BI Dashboard](dashboards/Ecommerce_Revenue_Profit_Intelligence.pbix) | [SQL Analysis](sql/) | [Python Pipeline](src/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2563EB?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-172B4D?style=for-the-badge)
+
+[Power BI Dashboard](dashboards/Ecommerce_Revenue_Profit_Intelligence.pbix) • [SQL Analytics](sql/) • [Python Pipeline](src/)
+
+</div>
+
+---
+
+## 01. Project Overview
+
+An end-to-end e-commerce analytics project designed to evaluate revenue performance, analyze customer purchasing behavior, and identify business growth opportunities through interactive business intelligence dashboards.
+
+The project integrates Python-based data processing, PostgreSQL database management, SQL analytics, RFM customer segmentation, and Power BI visualization into a unified analytical workflow.
+
+### Business Objectives
+
+- Monitor revenue, sales volume, and key performance indicators.
+- Analyze monthly revenue trends and purchasing patterns.
+- Identify top-performing products and geographic markets.
+- Segment customers using Recency, Frequency, and Monetary analysis.
+- Identify customer retention and engagement opportunities.
+- Translate analytical findings into actionable business recommendations.
+
+### Project Deliverables
+
+| Deliverable | Description |
+|---|---|
+| Data Processing Pipeline | Python and Pandas-based data cleaning and transformation |
+| Relational Database | PostgreSQL-based structured data storage |
+| SQL Analytics | Revenue, product, and customer performance analysis |
+| Customer Segmentation | RFM-based behavioral customer classification |
+| Executive Dashboard | Interactive revenue and sales performance reporting |
+| Customer Intelligence Dashboard | Customer segmentation and revenue contribution analysis |
 
 ---
 
-## 01. Executive Overview
-
-**The Business Problem**
-
-E-commerce businesses generate large volumes of transactional data, but raw records alone cannot explain revenue performance, purchasing behavior, or customer retention opportunities.
-
-This project transforms transactional sales data into actionable business intelligence using an end-to-end analytics workflow.
-
-**The Solution**
-
-I developed a data analytics solution that combines:
-
-- Python-based data cleaning and transformation.
-- PostgreSQL and SQL for structured analysis.
-- RFM modeling for customer segmentation.
-- Power BI and DAX for interactive business reporting.
-
-**The Outcome**
-
-Two interactive dashboards that help explore sales performance, identify high-value customers, and uncover opportunities for better business decisions.
-
----
 
 ## 02. Business Performance Snapshot
 
