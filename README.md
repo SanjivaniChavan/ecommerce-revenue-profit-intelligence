@@ -5,7 +5,7 @@
 
 ### End-to-End Data Analytics & Business Intelligence
 
-Transforming transactional data into meaningful revenue insights, customer intelligence, and data-driven business strategies.
+*Transforming Raw Transactional Data into Actionable Business Insights*
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -22,238 +22,413 @@ Transforming transactional data into meaningful revenue insights, customer intel
 
 ## 01. Project Overview
 
-An end-to-end e-commerce analytics project designed to evaluate revenue performance, analyze customer purchasing behavior, and identify business growth opportunities through interactive business intelligence dashboards.
+An end-to-end e-commerce analytics project designed to evaluate revenue performance, analyze customer purchasing behavior, identify high-value customer segments, and support data-driven business decisions.
 
-The project integrates Python-based data processing, PostgreSQL database management, SQL analytics, RFM customer segmentation, and Power BI visualization into a unified analytical workflow.
+The project integrates Python-based data processing, PostgreSQL database management, advanced SQL analytics, and interactive Power BI dashboards to transform raw transactional data into meaningful business intelligence.
 
 ### Business Objectives
 
-- Monitor revenue, sales volume, and key performance indicators.
-- Analyze monthly revenue trends and purchasing patterns.
-- Identify top-performing products and geographic markets.
-- Segment customers using Recency, Frequency, and Monetary analysis.
-- Identify customer retention and engagement opportunities.
-- Translate analytical findings into actionable business recommendations.
-
-### Project Deliverables
-
-| Deliverable | Description |
-|---|---|
-| Data Processing Pipeline | Python and Pandas-based data cleaning and transformation |
-| Relational Database | PostgreSQL-based structured data storage |
-| SQL Analytics | Revenue, product, and customer performance analysis |
-| Customer Segmentation | RFM-based behavioral customer classification |
-| Executive Dashboard | Interactive revenue and sales performance reporting |
-| Customer Intelligence Dashboard | Customer segmentation and revenue contribution analysis |
+- Monitor overall sales performance and revenue trends.
+- Identify top-performing products and geographical markets.
+- Analyze customer purchasing patterns and engagement.
+- Segment customers using Recency, Frequency, and Monetary (RFM) analysis.
+- Identify high-value customers and potential retention opportunities.
+- Develop interactive dashboards for business decision-making.
 
 ---
 
+## 02. Key Performance Indicators
 
-## 02. Business Performance Snapshot
+### Revenue Intelligence
 
-| Key Performance Indicator | Value |
+| Metric | Value |
 |---|---:|
-| Total Revenue | **20.48M** |
-| Total Orders | **~40K** |
-| Units Sold | **~11M** |
-| Average Order Value | **510.92** |
-| Total Customers | **~5.9K** |
-| Customer Segments | **6** |
-| Champions Share | **25.09%** |
+| Total Revenue | 20.48M |
+| Total Orders | Approximately 40K |
+| Total Units Sold | Approximately 11M |
+| Average Order Value | 510.92 |
 
-*Values reflect the current Power BI dashboard. Monetary units and calculations should be validated against the source dataset.*
+### Customer Intelligence
+
+| Metric | Value |
+|---|---:|
+| Total Customers | 5,878 |
+| Customer Segments | 6 |
+| Champions Percentage | 25.09% |
+| Champions Customers | 1,475 |
+| Champions Revenue | Approximately 12M |
+
+> Values reflect the current dashboard outputs. Abbreviated values are rounded for presentation. Currency and KPI calculations require final source-level validation.
 
 ---
 
-## 03. Dashboard Showcase
+## 03. Interactive Power BI Dashboards
 
-### Dashboard 01 — Executive Revenue Intelligence
+### Dashboard 1 — Revenue Intelligence
 
-**Business Question:** How is the business performing, and where is revenue generated?
+**Executive Sales Performance Dashboard**
 
-The dashboard provides a consolidated view of e-commerce sales performance.
+![Revenue Overview Dashboard](images/revenue_dashboard.png)
+
+The Revenue Intelligence dashboard provides an executive-level overview of e-commerce sales performance.
 
 **Key Features**
-- Revenue, orders, units sold, and average order value KPIs.
-- Monthly revenue trends.
-- Top 10 revenue-generating products.
+
+- Total revenue, orders, units sold, and average order value.
+- Monthly revenue trend analysis.
 - Top 10 countries by revenue.
+- Top 10 transaction descriptions by revenue.
+- Interactive visual exploration.
+- Consistent KPI presentation and business-focused visualization.
 
-**Key Observation**
+**Business Applications**
 
-The United Kingdom contributes the largest share of revenue among the displayed countries, indicating geographic revenue concentration.
+- Monitor sales performance over time.
+- Identify seasonal revenue patterns.
+- Evaluate geographical market performance.
+- Identify high-revenue transaction categories.
 
-### Dashboard 02 — Customer Segmentation & RFM Intelligence
+---
 
-**Business Question:** Which customer groups should the business prioritize?
+### Dashboard 2 — Customer Intelligence
 
-Customers are segmented using **Recency, Frequency, and Monetary (RFM)** analysis.
+**Customer Segmentation & RFM Analysis**
+
+![Customer Segmentation Dashboard](images/customer_dashboard.png)
+
+The Customer Intelligence dashboard analyzes customer behavior and revenue contribution through RFM-based segmentation.
 
 **Key Features**
-- Customer distribution across six RFM segments.
+
+- Total customer count.
+- Champions customer percentage.
+- Number of customer segments.
+- Customer distribution across RFM segments.
 - Average customer monetary value by segment.
 - Revenue contribution by customer segment.
-- Interactive customer-segment filtering.
+- Interactive customer segment filtering.
 
-| Customer Segment | Customers | Business Opportunity |
-|---|---:|---|
-| Champions | 1,475 | VIP engagement and retention |
-| Loyal Customers | 787 | Loyalty rewards and referrals |
-| Potential Loyalists | 1,841 | Repeat-purchase campaigns |
-| At Risk | 89 | Targeted win-back strategies |
-| Hibernating | 1,526 | Reactivation assessment |
-| New Customers | 160 | Second-purchase engagement |
+**Business Applications**
 
-*Segment counts are based on the current dashboard and should be rechecked after refreshing the data.*
+- Identify high-value and loyal customers.
+- Understand customer purchasing behavior.
+- Support targeted marketing campaigns.
+- Identify customer retention and reactivation opportunities.
+
+[Download Power BI Dashboard (.pbix)](dashboards/Ecommerce_Revenue_Profit_Intelligence.pbix)
 
 ---
 
-## 04. End-to-End Analytics Architecture
+## 04. Technical Architecture
 
-```text
-E-Commerce Transaction Data
-            |
-            v
-      Python + Pandas
-   Data Cleaning & Validation
-            |
-            v
-         PostgreSQL
-   Structured Data Storage
-            |
-            v
-        SQL Analytics
- Revenue | Products | Customers
-            |
-            v
-      RFM Segmentation
- Recency | Frequency | Monetary
-            |
-            v
-       Power BI + DAX
- Interactive Business Dashboards
+The project follows a structured analytics workflow, separating data preparation, storage, analysis, and visualization.
+
+```mermaid
+flowchart TD
+    A[Raw E-Commerce Transaction Data] --> B[Python and Pandas]
+    B --> C[Data Cleaning and Transformation]
+    C --> D[PostgreSQL Database]
+    D --> E[SQL Business Analytics]
+    D --> F[Customer RFM Analysis]
+    E --> G[Power BI and DAX]
+    F --> G
+    G --> H[Revenue Intelligence Dashboard]
+    G --> I[Customer Intelligence Dashboard]
+    H --> J[Business Insights]
+    I --> J
 ```
 
----
-
-## 05. Technology Stack
+### Technology Stack
 
 | Technology | Application |
 |---|---|
-| Python | Data processing and analytics |
+| Python | Data processing and automation |
 | Pandas | Data cleaning and transformation |
 | PostgreSQL | Relational data storage |
-| SQL | Revenue and customer analysis |
-| RFM Analysis | Customer segmentation |
-| Power BI | Interactive dashboard development |
-| DAX | KPI and analytical measures |
+| SQL | Business analytics and aggregations |
+| Power BI | Interactive dashboards and reporting |
+| DAX | KPI calculations and analytical measures |
 | Git & GitHub | Version control and documentation |
 
 ---
 
-## 06. Business Insights & Recommendations
+## 05. Data Processing & Analytics
 
-### Insight 01 — Geographic Revenue Concentration
+### 5.1 Data Preparation
 
-The United Kingdom dominates the country revenue ranking.
+Python and Pandas are used to prepare transactional data for downstream analysis.
 
-**Recommendation:** Investigate geographic concentration and evaluate opportunities in other markets.
+The data preparation workflow includes:
 
-### Insight 02 — High-Value Customer Retention
+- Data inspection and exploratory analysis.
+- Identification of missing and invalid values.
+- Duplicate transaction handling.
+- Cancellation analysis.
+- Data type standardization.
+- Transaction-level revenue calculations.
+- Preparation of analytical datasets.
 
-Champions represent approximately 25% of customers and lead revenue contribution among the customer segments.
+### 5.2 Database Management
 
-**Recommendation:** Test VIP benefits, personalized offers, and retention initiatives.
+PostgreSQL serves as the relational database layer for storing and analyzing processed transactional and customer-level data.
 
-### Insight 03 — Potential Loyalists Represent a Growth Opportunity
+The database supports:
 
-Potential Loyalists are the largest customer segment, with 1,841 customers.
+- Structured transaction storage.
+- Customer-level analytical datasets.
+- Revenue aggregations.
+- Product and geographical analysis.
+- Customer purchasing behavior analysis.
+- Integration with Power BI.
 
-**Recommendation:** Test targeted repeat-purchase and loyalty campaigns.
+### 5.3 SQL Business Analytics
 
-### Insight 04 — Monthly Revenue Fluctuations
+SQL queries are organized into dedicated scripts for revenue analysis, customer analysis, and advanced analytics.
 
-Revenue varies considerably across the reporting period.
+| Analysis Area | Business Purpose |
+|---|---|
+| Revenue Analysis | Evaluate overall sales performance |
+| Monthly Sales | Identify trends and seasonal patterns |
+| Product Analysis | Identify high-revenue items and descriptions |
+| Country Analysis | Evaluate geographical market performance |
+| Customer Analysis | Understand purchasing behavior |
+| RFM Segmentation | Identify customer value and engagement |
+| Advanced Analytics | Explore additional business performance patterns |
 
-**Recommendation:** Investigate seasonality, customer purchasing patterns, and reporting-period effects.
+### 5.4 Power BI & DAX
 
-*These observations describe patterns in the dataset and do not establish causal relationships.*
+Power BI provides the visualization and reporting layer, supported by analytical measures for business KPIs.
+
+Key measures include:
+
+- Total Revenue
+- Total Orders
+- Units Sold
+- Average Order Value
+- Total Customers
+- Total Segments
+- Champions Percentage
+- Average Customer Monetary Value
+- RFM Customer Revenue
 
 ---
 
-## 07. Project Structure
+## 06. Customer Segmentation — RFM Analysis
+
+RFM analysis is a customer segmentation technique used to evaluate customer purchasing behavior across three dimensions.
+
+| Dimension | Description |
+|---|---|
+| Recency (R) | How recently a customer made a purchase |
+| Frequency (F) | How frequently a customer makes purchases |
+| Monetary (M) | How much a customer spends |
+
+Customers are categorized into six distinct segments based on their purchasing behavior and RFM scores.
+
+### Customer Segment Distribution
+
+| Customer Segment | Customers | Business Interpretation |
+|---|---:|---|
+| Potential Loyalists | 1,841 | Customers with potential for stronger engagement |
+| Hibernating | 1,526 | Customers with relatively low recent engagement |
+| Champions | 1,475 | High-value and highly engaged customers |
+| Loyal Customers | 787 | Customers demonstrating consistent purchasing behavior |
+| New Customers | 160 | Recently acquired customers |
+| At Risk | 89 | Customers requiring targeted retention attention |
+| **Total** | **5,878** | |
+
+### Revenue Contribution by Segment
+
+| Customer Segment | Approximate Revenue |
+|---|---:|
+| Champions | 12.0M |
+| Loyal Customers | 2.5M |
+| Potential Loyalists | 1.7M |
+| Hibernating | 0.7M |
+| At Risk | 0.3M |
+| New Customers | 0.3M |
+
+---
+
+## 07. Key Business Insights & Recommendations
+
+### Revenue Performance
+
+- The United Kingdom represents the dominant geographical market by revenue.
+- Monthly revenue trends demonstrate recurring peaks toward the end of the year, suggesting potential seasonal purchasing patterns.
+- Revenue is concentrated across a subset of high-performing transaction descriptions.
+- International markets provide opportunities for further geographical performance analysis.
+
+### Customer Intelligence
+
+- Champions represent approximately 25% of the customer base and contribute approximately 12M in customer-segment revenue.
+- Potential Loyalists form the largest customer segment, presenting opportunities for loyalty development.
+- Hibernating customers represent a substantial customer group that could benefit from reactivation campaigns.
+- At Risk customers may require targeted retention initiatives.
+- Champions demonstrate the highest average monetary value among the identified customer segments.
+
+### Recommended Business Actions
+
+| Customer Segment | Recommended Strategy |
+|---|---|
+| Champions | Premium rewards and exclusive loyalty benefits |
+| Loyal Customers | Personalized offers and cross-selling campaigns |
+| Potential Loyalists | Loyalty incentives and repeat-purchase campaigns |
+| New Customers | Welcome offers and onboarding campaigns |
+| At Risk | Personalized retention and win-back offers |
+| Hibernating | Targeted reactivation campaigns |
+
+These recommendations represent potential business actions derived from the dashboard findings rather than measured campaign outcomes.
+
+---
+
+## 08. Repository Structure
 
 ```text
 ecommerce-revenue-profit-intelligence/
-|
-|-- dashboards/
-|   |-- Ecommerce_Revenue_Profit_Intelligence.pbix
-|
-|-- sql/
-|   |-- schema.sql
-|   |-- revenue_analysis.sql
-|   |-- customer_analysis.sql
-|   |-- advanced_analytics.sql
-|
-|-- src/
-|   |-- inspect_data.py
-|   |-- data_cleaning.py
-|   |-- db_connection.py
-|   |-- import_data.py
-|   |-- kpi_analysis.py
-|   |-- rfm_segmentation.py
-|
-|-- requirements.txt
-|-- .gitignore
-|-- README.md
+│
+├── dashboards/
+│   └── Ecommerce_Revenue_Profit_Intelligence.pbix
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── images/
+│   ├── revenue_dashboard.png
+│   └── customer_dashboard.png
+│
+├── notebooks/
+├── reports/
+│
+├── sql/
+│   ├── schema.sql
+│   ├── revenue_analysis.sql
+│   ├── customer_analysis.sql
+│   └── advanced_analytics.sql
+│
+├── src/
+│   ├── inspect_data.py
+│   ├── data_cleaning.py
+│   ├── db_connection.py
+│   ├── import_data.py
+│   ├── kpi_analysis.py
+│   └── rfm_segmentation.py
+│
+├── tests/
+├── .gitignore
+├── requirements.txt
+└── README.md
 ```
+
+The structure represents the local project organization. Empty directories and excluded datasets may not appear in the public repository.
 
 ---
 
-## 08. Getting Started
+## 09. Getting Started
 
-**Clone the repository**
+### Prerequisites
+
+- Python 3
+- PostgreSQL
+- Power BI Desktop
+- Git
+- Visual Studio Code or another code editor
+
+### Clone the Repository
 
 ```bash
 git clone https://github.com/SanjivaniChavan/ecommerce-revenue-profit-intelligence.git
 cd ecommerce-revenue-profit-intelligence
 ```
 
-**Install dependencies**
+### Create a Virtual Environment
 
 ```bash
 python -m venv .venv
+```
+
+Activate the virtual environment on Windows:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+For macOS or Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+### Install Dependencies
+
+```bash
 pip install -r requirements.txt
 ```
 
-Activate the virtual environment using the command appropriate for your operating system.
+### Configure the Environment
 
-**Configure the environment**
-
-1. Prepare the source transaction dataset.
+1. Prepare the source e-commerce transaction dataset.
 2. Configure PostgreSQL and database connection settings.
-3. Review the Python scripts and SQL queries.
-4. Open the Power BI `.pbix` file in Power BI Desktop.
-5. Update the data-source connection before refreshing.
+3. Review the Python scripts for dataset paths and processing requirements.
+4. Create the required database tables using the SQL schema.
+5. Execute the data processing and analytical workflows.
+6. Open the Power BI dashboard in Power BI Desktop.
+7. Update the data-source connection before refreshing the report.
 
 **Data Availability:** Raw and processed datasets are excluded from the public repository. Reproducing the analysis requires the appropriate source dataset and database configuration.
 
 ---
 
-## 09. Future Enhancements
+## 10. Project Highlights
 
-- [ ] Add high-resolution screenshots of both dashboards.
-- [ ] Validate and document KPI and DAX calculations.
-- [ ] Add automated data-quality tests.
-- [ ] Introduce profitability and margin analysis when reliable cost data is available.
-- [ ] Provide a reproducible sample dataset.
+- End-to-end data analytics workflow.
+- Python-based data cleaning and transformation.
+- PostgreSQL relational database integration.
+- SQL-driven business intelligence and analytical reporting.
+- Customer segmentation using RFM methodology.
+- DAX-based business KPI calculations.
+- Two interactive Power BI dashboards.
+- Revenue, product, market, and customer-level analytics.
+- Business-focused insights and actionable recommendations.
+- Structured project documentation and Git version control.
 
 ---
 
-### Project Summary
+## 11. Future Enhancements
 
-**Domain:** E-Commerce Analytics  
-**Focus:** Revenue Intelligence, Customer Segmentation, Business Intelligence  
-**Core Skills:** Python, SQL, PostgreSQL, Power BI, DAX, RFM Analysis
+- [x] Develop Revenue Intelligence Dashboard.
+- [x] Develop Customer Intelligence Dashboard.
+- [x] Implement RFM-based customer segmentation.
+- [x] Add dashboard screenshots to project documentation.
+- [ ] Validate and document KPI and DAX calculations.
+- [ ] Add automated data-quality tests.
+- [ ] Provide a reproducible sample dataset.
+- [ ] Introduce profitability and margin analysis when reliable cost data is available.
+- [ ] Explore predictive customer churn analysis.
+- [ ] Implement customer lifetime value estimation.
+- [ ] Automate data refresh and reporting workflows.
 
-**Turning transactional data into actionable business insights.**
+---
+
+## 12. Author
+
+**Sanjivani Chavan**
+
+Software Engineer | Artificial Intelligence & Data Science
+
+Interested in Data Analytics, Business Intelligence, Backend Engineering, and Artificial Intelligence.
+
+[![GitHub](https://img.shields.io/badge/GitHub-SanjivaniChavan-181717?style=for-the-badge&logo=github)](https://github.com/SanjivaniChavan)
+
+---
+
+<div align="center">
+
+### From Data to Insights. From Insights to Decisions.
+
+*An end-to-end analytics portfolio project demonstrating technical implementation, analytical thinking, and business intelligence.*
+
+If you find this project useful, consider giving the repository a star.
+
+</div>
