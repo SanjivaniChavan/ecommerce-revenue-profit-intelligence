@@ -395,21 +395,36 @@ pip install -r requirements.txt
 
 ---
 
-## 11. Future Enhancements
+## 11. Project Status & Future Roadmap
 
-- [x] Develop Revenue Intelligence Dashboard.
-- [x] Develop Customer Intelligence Dashboard.
-- [x] Implement RFM-based customer segmentation.
-- [x] Add dashboard screenshots to project documentation.
-- [ ] Validate and document KPI and DAX calculations.
-- [ ] Add automated data-quality tests.
-- [ ] Provide a reproducible sample dataset.
-- [ ] Introduce profitability and margin analysis when reliable cost data is available.
-- [ ] Explore predictive customer churn analysis.
-- [ ] Implement customer lifetime value estimation.
-- [ ] Automate data refresh and reporting workflows.
+### Completed Milestones
+
+- [x] Data cleaning and preprocessing using Python and Pandas.
+- [x] PostgreSQL database integration and data modeling.
+- [x] SQL-based revenue and customer analytics.
+- [x] DAX-based business KPI development.
+- [x] RFM-based customer segmentation.
+- [x] Interactive Revenue Intelligence Dashboard.
+- [x] Interactive Customer Intelligence Dashboard.
+- [x] Dashboard screenshots and project documentation.
+- [x] GitHub repository publication and version control.
+
+### Future Roadmap
+
+- Advanced KPI validation and automated data-quality testing.
+- Reproducible sample dataset for independent analysis.
+- Profitability and margin analysis with reliable cost data.
+- Predictive customer churn and lifetime value modeling.
+- Automated data refresh and reporting workflows.
 
 ---
+
+**Project Status:** Completed — Core Implementation
+
+The project demonstrates an end-to-end data analytics
+workflow, transforming raw e-commerce transactions into
+actionable business insights through Python, SQL,
+PostgreSQL, Power BI, and DAX.
 
 ## 12. Author
 
