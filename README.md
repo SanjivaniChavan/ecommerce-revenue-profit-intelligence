@@ -428,11 +428,11 @@ PostgreSQL, Power BI, and DAX.
 
 ## 12. Author
 
-**Sanjivani Chavan**
+Sanjivani Chavan
 
 Software Engineer | Artificial Intelligence & Data Science
 
-Interested in Data Analytics, Business Intelligence, Backend Engineering, and Artificial Intelligence.
+Experienced in backend development, data analytics, business intelligence, and AI-driven solutions, with a focus on building scalable applications and transforming complex data into actionable business insights.
 
 [![GitHub](https://img.shields.io/badge/GitHub-SanjivaniChavan-181717?style=for-the-badge&logo=github)](https://github.com/SanjivaniChavan)
 
